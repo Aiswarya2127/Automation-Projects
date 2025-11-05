@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-10-22T20:39:01 IST" name="Suite" finished-at="2025-10-22T20:39:06 IST" duration-ms="5100">
+    <groups>
+    </groups>
+    <test started-at="2025-10-22T20:39:01 IST" name="Test" finished-at="2025-10-22T20:39:06 IST" duration-ms="5100">
+      <class name="mavendemo.MavenDemo">
+        <test-method is-config="true" signature="browserSetUp()[pri:0, instance:mavendemo.MavenDemo@36bc55de]" started-at="2025-10-22T20:39:01 IST" name="browserSetUp" finished-at="2025-10-22T20:39:04 IST" duration-ms="2454" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserSetUp -->
+        <test-method signature="ekart()[pri:0, instance:mavendemo.MavenDemo@36bc55de]" started-at="2025-10-22T20:39:04 IST" name="ekart" finished-at="2025-10-22T20:39:05 IST" duration-ms="885" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ekart -->
+        <test-method signature="qaBrains()[pri:0, instance:mavendemo.MavenDemo@36bc55de]" started-at="2025-10-22T20:39:05 IST" name="qaBrains" finished-at="2025-10-22T20:39:06 IST" duration-ms="1383" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- qaBrains -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:mavendemo.MavenDemo@36bc55de]" started-at="2025-10-22T20:39:06 IST" name="closeBrowser" finished-at="2025-10-22T20:39:06 IST" duration-ms="286" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+      </class> <!-- mavendemo.MavenDemo -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
